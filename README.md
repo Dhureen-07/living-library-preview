@@ -1,29 +1,44 @@
-# The Living Library
+# The Living Library · South Campus
 
-[Open the interactive visitor preview](https://dhureen-07.github.io/living-library-preview/)
+[Visit the interactive preview](https://dhureen-07.github.io/living-library-preview/)
 
-A walk through a university library, built with WebGL 2 and native browser controls. The interior is an original interpretation inspired by NIE Mysuru. This is an independent design preview with 88 sample copies. It does not represent campus inventory or an official lending service.
+A first-person study space for exploring engineering and computing. This independent WebGL interpretation of NIE Mysuru uses simulated shelving. It is not an official catalogue or an architectural survey.
 
-## A two-minute tour
+## Walk in and sit down
 
-1. Scroll or swipe through the doorway. Reverse direction mid-approach to step outside. Enter and Skip to shelves are also available.
-2. Open Featured discoveries. Use the arrow keys or select a book along the arc, then choose Pick up.
-3. Drag the cover to turn it, zoom with the wheel or the on-screen controls, and open Availability. Escape steps back.
-4. Try Departments, switch floors or press / to search. Look up Feedback for original control systems lessons.
-5. Try a simulated loan. Reloading the page resets circulation. Saved books can stay in this browser.
+1. Scroll or swipe through the entrance. Reverse your scroll to step back, or use Enter library. Skip to shelves goes directly to electrical engineering.
+2. Choose a floor from the lower toolbar. The glass lift moves between floors. Choose Departments for a direct route, or walk using WASD and drag to look. Shift speeds up movement.
+3. Select a cover or search with /. Inspect 3D lets you rotate and zoom. Choose **Read at desk** on an available copy. Follow the book to the chair or press Skip.
+4. Use **Read text** for the enlarged guide and **Answer** for the worked response. Selected titles also link to external resources. Choose **Shelf** or press Escape to return to the selected copy.
+5. Try Discover for the curved gallery. Swipe, scroll or use the arrow keys to browse. Pick up opens the book. List offers a direct alternative.
 
-Use WASD to walk, drag to look, M for the map and Home to reset. The entrance offers a lightweight catalogue. The interface respects the device's reduced motion setting.
+Each department has an original study guide with a question and response. These are independent notes shared by titles in that department. For six further lessons, search for Feedback. Desk reading is a visual study session and does not issue a loan. Borrow and Return simulate circulation separately.
 
-## Run locally
+## Floors
 
-Download `index.html` and open it in a modern browser, or run `python -m http.server 8000 --bind 127.0.0.1` from the repository and open http://127.0.0.1:8000/. No build tools, credentials or cloud database are required.
+| Floor | Departments |
+| --- | --- |
+| 01 | Electrical, Mechanical, Civil |
+| 02 | Computer Science, Mathematics and Physics, Electronics and Communication |
+| 03 | Artificial Intelligence, Machine Learning, AI Agents, Blockchain, Generative AI, Prompt Engineering, Cybersecurity |
 
-## Scope and feedback
+The preview starts with 364 individually addressed copies. Each of the 13 racks has four shelves of seven. Multiple copies share a title. Titles include academic references, research papers and original sample field notes. The covers are generated illustrations. No campus records, owner tools or private photographs are distributed.
 
-The geometry, procedural jackets and sample lessons are part of the preview. The private catalogue, source photographs, administrator tools, live AI services and persistent circulation server are excluded. Keep this repository limited to shareable visitor content.
+## Appearance and navigation
 
-For feedback, include your screen size, browser, the step you tried, what happened and what you expected. Please omit personal information and account details.
+Auto switches the interface and scene based on your device clock and a seasonal daylight approximation. Light and Dark override it. The browser remembers your choice. M toggles the map. Home resets the viewpoint. Reduced motion skips guided travel. Use Lightweight view for a catalogue without movement. On narrow screens the bottom toolbar scrolls horizontally.
 
-## Check the visitor journey
+## Reading resources
 
-With Node.js and Chrome installed, run `npm install --no-save playwright` and then `node preview-test.cjs` from the repository root. The script opens the local HTML in Chrome at a 390 × 844 emulated touch viewport. It checks the swipe entrance, gallery navigation, inspection, loan state, return, catalogue count and absence of an administration entry. It saves portrait screenshots in `evidence/`. This is browser emulation. Device performance can vary.
+- [OpenStax calculus](https://openstax.org/books/calculus-volume-1/pages/1-introduction) and [physics](https://openstax.org/books/university-physics-volume-1/pages/1-introduction)
+- [MIT OpenCourseWare signals and inference](https://ocw.mit.edu/courses/6-011-introduction-to-communication-control-and-signal-processing-spring-2010/resources/mit6011_s10_coursetextbook_pdf/)
+- [Statistical learning](https://www.statlearning.com/), [Deep Learning](https://www.deeplearningbook.org/) and [Computational Agents](https://www.artint.info/3e/resources/index.html)
+- [Mastering Bitcoin](https://github.com/bitcoinbook/bitcoinbook), [AI Agents in Action](https://www.manning.com/books/ai-agents-in-action) and [Prompt Engineering in Practice](https://www.manning.com/books/prompt-engineering-in-practice)
+
+## Local use and checks
+
+Open `index.html` in a WebGL 2 browser or run `python -m http.server 8000 --bind 127.0.0.1` and visit http://127.0.0.1:8000/. Sample loans reset on reload. Saved items are browser-local.
+
+With Node.js and Chrome installed, run `npm install --no-save playwright` and `node preview-test.cjs`. The test opens the HTML in Chrome with a 390 × 844 emulated touch viewport and saves images in `evidence/`. It exercises the entrance, gallery, lending, reader, return to the shelf, theme, lift, AI Agents rack and catalogue count.
+
+For feedback, include screen size, browser and the step where the experience diverged from what you expected. Please omit personal information.
