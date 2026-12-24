@@ -11,7 +11,7 @@ async function test(){
  await p.goto(require('url').pathToFileURL(require('path').resolve(file)).href)
  const tap=async a=>p.locator('[data-act="'+a+'"]:visible').first().tap()
  await p.waitForSelector('[data-act=enter]:enabled')
- await p.waitForTimeout(1000)
+ await p.waitForTimeout(1700)
  await p.screenshot({path:'evidence/portrait.png'})
  const touch=await p.context().newCDPSession(p)
  for(const [type,y] of [['touchStart',650],['touchMove',420],['touchMove',130],['touchEnd',0]]){
@@ -19,10 +19,12 @@ async function test(){
  }
  await p.waitForSelector('body[data-view=hall]')
  await p.waitForTimeout(1100)
+ await p.screenshot({path:'evidence/touch-hall.png'})
  await p.locator('#guide [data-act=featured]').tap()
  await p.waitForTimeout(600)
 
  await p.waitForTimeout(700)
+ await p.screenshot({path:'evidence/touch-discovery.png'})
  await p.waitForSelector('#arc:visible')
 
  await tap('next')
@@ -42,7 +44,9 @@ async function test(){
  await tap('stand');await p.click('#fast')
  await p.selectOption('#appearance','night')
  assert.equal(await p.locator('html').getAttribute('data-theme'),'night')
- await p.selectOption('#floor','3')
+ await p.selectOption('#floor','2')
+ await p.waitForSelector('body:not([data-moving])')
+ await tap('rise')
  await p.waitForSelector('body[data-moving=lift]')
  await p.waitForSelector('body:not([data-moving])')
  await p.screenshot({path:'evidence/intelligence.png'})

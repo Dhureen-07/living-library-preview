@@ -4,6 +4,14 @@
 
 A first-person study space for exploring engineering and computing. This independent WebGL interpretation of NIE Mysuru uses simulated shelving. It is not an official catalogue or an architectural survey.
 
+## South Campus · architectural edition
+
+The opening is a line study of the actual WebGL room. Scroll dissolves those outlines into the finished space. Move the pointer to shift the perspective. Enter library runs the approach, and Enter now finishes it immediately. Visitors who prefer reduced motion start with full materials and skip camera travel.
+
+The reading rooms use curved upholstered seating, rounded reading tables, pendant lamps and lit metal racks. The floor controls move one stop at a time. Page Up and Page Down use the lift from the hall. Choosing floor three from floor one includes a stop on floor two.
+
+The public build is visitor-only. The separate owner panel and persistent loan database require the private server and are deliberately absent from Pages. The preview cannot change campus records.
+
 ## Walk in and sit down
 
 1. Scroll or swipe through the entrance. Reverse your scroll to step back, or use Enter library. Skip to shelves goes directly to electrical engineering.
@@ -42,3 +50,4 @@ Open `index.html` in a WebGL 2 browser or run `python -m http.server 8000 --bind
 With Node.js and Chrome installed, run `npm install --no-save playwright` and `node preview-test.cjs`. The test opens the HTML in Chrome with a 390 × 844 emulated touch viewport and saves images in `evidence/`. It exercises the entrance, gallery, lending, reader, return to the shelf, theme, lift, AI Agents rack and catalogue count.
 
 For feedback, include screen size, browser and the step where the experience diverged from what you expected. Please omit personal information.
+
