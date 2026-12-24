@@ -23,3 +23,7 @@ Download `index.html` and open it in a modern browser, or run `python -m http.se
 The geometry, procedural jackets and sample lessons are part of the preview. The private catalogue, source photographs, administrator tools, live AI services and persistent circulation server are excluded. Keep this repository limited to shareable visitor content.
 
 For feedback, include your screen size, browser, the step you tried, what happened and what you expected. Please omit personal information and account details.
+
+## Check the visitor journey
+
+With Node.js and Chrome installed, run `npm install --no-save playwright` and then `node preview-test.cjs` from the repository root. The script opens the local HTML in Chrome at a 390 × 844 emulated touch viewport. It checks the swipe entrance, gallery navigation, inspection, loan state, return, catalogue count and absence of an administration entry. It saves portrait screenshots in `evidence/`. This is browser emulation. Device performance can vary.
